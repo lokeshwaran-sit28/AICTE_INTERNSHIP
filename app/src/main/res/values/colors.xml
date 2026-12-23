@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Material 3 Palette -->
+    <color name="primary">#00695C</color> <!-- Deep Teal -->
+    <color name="primary_dark">#004D40</color>
+    <color name="primary_light">#E0F2F1</color>
+    <color name="accent">#00B0FF</color>
+    
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_background">#1A1C1E</color>
+    <color name="on_surface">#1A1C1E</color>
+    
+    <!-- Bin Status Colors -->
+    <color name="status_green">#2E7D32</color>
+    <color name="status_yellow">#F9A825</color>
+    <color name="status_red">#D84315</color>
+    
+    <!-- Muted background tints for cards -->
+    <color name="tint_green">#E8F5E9</color>
+    <color name="tint_yellow">#FFFDE7</color>
+    <color name="tint_red">#FBE9E7</color>
+    
+    <color name="card_stroke">#E0E0E0</color>
+    <color name="divider">#ECEFF1</color>
+</resources>

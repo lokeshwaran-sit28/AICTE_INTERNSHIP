@@ -1,0 +1,38 @@
+# Exclude backend (pushing Android app only)
+backend/
+
+# Gradle & build artifacts
+.gradle/
+build/
+app/build/
+*/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local machine configuration (contains SDK path)
+local.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing keys & secrets
+*.jks
+*.keystore
+key.properties
+.env
+.env.*
+google-services.json
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

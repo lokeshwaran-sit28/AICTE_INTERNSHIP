@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_dashboard"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="@string/title_dashboard" />
+
+    <item
+        android:id="@+id/navigation_bins"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="@string/title_bins" />
+
+    <item
+        android:id="@+id/navigation_map"
+        android:icon="@android:drawable/ic_dialog_map"
+        android:title="@string/title_map" />
+
+    <item
+        android:id="@+id/navigation_alerts"
+        android:icon="@android:drawable/ic_popup_reminder"
+        android:title="@string/title_alerts" />
+
+    <item
+        android:id="@+id/navigation_analytics"
+        android:icon="@android:drawable/ic_menu_report_image"
+        android:title="@string/title_analytics" />
+</menu>
